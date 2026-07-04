@@ -1,0 +1,46 @@
+{
+  "name": "mailkite-forge",
+  "version": "0.1.0",
+  "description": "MailKite for Laravel Forge — one command wires MailKite email (SMTP relay or native mailer + inbound webhook route) into a Forge-managed site's .env and deploy script.",
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "mailkite",
+    "laravel-forge",
+    "forge",
+    "email",
+    "smtp",
+    "webhook",
+    "laravel"
+  ],
+  "homepage": "https://mailkite.dev/docs",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mailkite/forge.git"
+  },
+  "bin": {
+    "mailkite-forge": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "prepublishOnly": "npm run build"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "mailkite": "^0.13.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0"
+  }
+}
